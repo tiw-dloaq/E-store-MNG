@@ -1,0 +1,75 @@
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\KimTruongSport.exe.config
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\KimTruongSport.exe
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\KimTruongSport.pdb
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\Guna.UI2.dll
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\itextsharp.dll
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\bin\Debug\itextsharp.xml
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.csproj.AssemblyReference.cache
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fKhachHang.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fNhaCungCap.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fNhanVien.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.Form1.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fQuanLy.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fSanPham.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fThongKe.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fTrangChu.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fTrangChuShadow.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.fXuatHoaDon.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.Properties.Resources.resources
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.csproj.GenerateResource.cache
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.csproj.CoreCompileInputs.cache
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruon.2DAEB6EA.Up2Date
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.exe
+C:\Users\itvip\Downloads\coop_food\coop_food\coop_food\form\CoopFood\KimTruongSport\obj\Debug\KimTruongSport.pdb
+R:\Kimtruongsport\KimTruongSport\bin\Debug\KimTruongSport.exe.config
+R:\Kimtruongsport\KimTruongSport\bin\Debug\KimTruongSport.exe
+R:\Kimtruongsport\KimTruongSport\bin\Debug\KimTruongSport.pdb
+R:\Kimtruongsport\KimTruongSport\bin\Debug\BouncyCastle.Crypto.dll
+R:\Kimtruongsport\KimTruongSport\bin\Debug\Guna.UI2.dll
+R:\Kimtruongsport\KimTruongSport\bin\Debug\itextsharp.dll
+R:\Kimtruongsport\KimTruongSport\bin\Debug\System.ComponentModel.Annotations.dll
+R:\Kimtruongsport\KimTruongSport\bin\Debug\itextsharp.xml
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.csproj.AssemblyReference.cache
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fKhachHang.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fNhaCungCap.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fNhanVien.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.Form1.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fQuanLy.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fSanPham.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fThongKe.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fTrangChu.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fTrangChuShadow.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.fXuatHoaDon.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.Properties.Resources.resources
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.csproj.GenerateResource.cache
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.csproj.CoreCompileInputs.cache
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruon.2DAEB6EA.Up2Date
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.exe
+R:\Kimtruongsport\KimTruongSport\obj\Debug\KimTruongSport.pdb
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\KimTruongSport.exe.config
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\KimTruongSport.exe
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\KimTruongSport.pdb
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\BouncyCastle.Crypto.dll
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\Guna.UI2.dll
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\itextsharp.dll
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\System.ComponentModel.Annotations.dll
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\bin\Debug\itextsharp.xml
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.csproj.AssemblyReference.cache
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fKhachHang.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fNhaCungCap.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fNhanVien.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.Form1.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fQuanLy.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fSanPham.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fThongKe.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fTrangChu.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fTrangChuShadow.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.fXuatHoaDon.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.Properties.Resources.resources
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.csproj.GenerateResource.cache
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.csproj.CoreCompileInputs.cache
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruon.2DAEB6EA.Up2Date
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.exe
+D:\WorkProject\Y2024\Van Dại FB 2024_03_20\Kimtruongsport_Src_Fixed_123\KimTruongSport\obj\Debug\KimTruongSport.pdb

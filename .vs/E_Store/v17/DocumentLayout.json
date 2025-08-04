@@ -1,0 +1,557 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|E-Store||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\dto\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dao\\chucvudao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dao\\chucvudao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dao\\taikhoandao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dao\\taikhoandao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dao\\cthddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\dao\\cthddao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dto\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dto\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\dto\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dto\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dao\\loaisanphamdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dao\\loaisanphamdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dao\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dao\\sanphamdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\dao\\sanphamdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\gui\\fthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\gui\\fthanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\gui\\fsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\gui\\fsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\gui\\fnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\gui\\fnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\enumerates\\messageboxtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\enumerates\\messageboxtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\utills\\messageboxutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\utills\\messageboxutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\gui\\fnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|solutionrelative:thethao\\gui\\fnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\dto\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\gui\\fxuathoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\gui\\fxuathoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\gui\\ftrangchushadow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\gui\\ftrangchushadow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\dto\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\Thethao.csproj|solutionrelative:thethao\\dto\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35972510-7DFF-404B-A025-549B20B77564}|Thethao\\E-Store.csproj|c:\\users\\tieub\\onedrive\\desktop\\btl cuahangdien tu\\btl\\thethao\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "Thethao\\Properties\\Resources.Designer.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "Thethao\\Properties\\Resources.Designer.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:05:45.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Program.cs",
+              "RelativeDocumentMoniker": "Thethao\\Program.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Program.cs",
+              "RelativeToolTip": "Thethao\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:05:23.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaiKhoanDAO.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\TaiKhoanDAO.cs",
+              "RelativeDocumentMoniker": "Thethao\\DAO\\TaiKhoanDAO.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\TaiKhoanDAO.cs",
+              "RelativeToolTip": "Thethao\\DAO\\TaiKhoanDAO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:18.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChucVuDAO.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\ChucVuDAO.cs",
+              "RelativeDocumentMoniker": "Thethao\\DAO\\ChucVuDAO.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\ChucVuDAO.cs",
+              "RelativeToolTip": "Thethao\\DAO\\ChucVuDAO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:14.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\TaiKhoan.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\TaiKhoan.cs",
+              "RelativeToolTip": "Thethao\\DTO\\TaiKhoan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:06.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Thethao\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Resources.resx",
+              "RelativeToolTip": "Thethao\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-04T04:59:18.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Thethao\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Resources.resx",
+              "RelativeToolTip": "Thethao\\Properties\\Resources.resx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAEwIQAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-04T05:04:17.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CTHDDAO.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\CTHDDAO.cs",
+              "RelativeDocumentMoniker": "Thethao\\DAO\\CTHDDAO.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\CTHDDAO.cs",
+              "RelativeToolTip": "Thethao\\DAO\\CTHDDAO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:00.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\packages.config",
+              "RelativeDocumentMoniker": "Thethao\\packages.config",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\packages.config",
+              "RelativeToolTip": "Thethao\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-04T05:00:49.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\App.config",
+              "RelativeDocumentMoniker": "Thethao\\App.config",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\App.config",
+              "RelativeToolTip": "Thethao\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-04T04:58:48.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Thethao\\Properties\\Settings.settings",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Settings.settings",
+              "RelativeToolTip": "Thethao\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-08-04T04:59:11.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\Result.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\Result.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\Result.cs",
+              "RelativeToolTip": "Thethao\\DTO\\Result.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:57.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Settings.cs",
+              "RelativeDocumentMoniker": "Thethao\\Settings.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Settings.cs",
+              "RelativeToolTip": "Thethao\\Settings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBMAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T04:59:15.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "E-Store",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\E-Store.csproj",
+              "RelativeDocumentMoniker": "Thethao\\E-Store.csproj",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\E-Store.csproj",
+              "RelativeToolTip": "Thethao\\E-Store.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-04T05:03:56.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\NhanVien.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\NhanVien.cs",
+              "RelativeToolTip": "Thethao\\DTO\\NhanVien.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:59.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\SanPham.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\SanPham.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\SanPham.cs",
+              "RelativeToolTip": "Thethao\\DTO\\SanPham.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:03:03.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "Thethao\\Properties\\Settings.Designer.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "Thethao\\Properties\\Settings.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA8AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:03:44.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoaiSanPhamDAO.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\LoaiSanPhamDAO.cs",
+              "RelativeDocumentMoniker": "Thethao\\DAO\\LoaiSanPhamDAO.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\LoaiSanPhamDAO.cs",
+              "RelativeToolTip": "Thethao\\DAO\\LoaiSanPhamDAO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:24.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Thethao\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Thethao\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T04:59:31.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\DataProvider.cs",
+              "RelativeDocumentMoniker": "Thethao\\DAO\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\DataProvider.cs",
+              "RelativeToolTip": "Thethao\\DAO\\DataProvider.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:22.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SanPhamDAO.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\SanPhamDAO.cs",
+              "RelativeDocumentMoniker": "Thethao\\DAO\\SanPhamDAO.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DAO\\SanPhamDAO.cs",
+              "RelativeToolTip": "Thethao\\DAO\\SanPhamDAO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:02:19.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "fThanhToan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fThanhToan.cs",
+              "RelativeDocumentMoniker": "Thethao\\GUI\\fThanhToan.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fThanhToan.cs [Design]",
+              "RelativeToolTip": "Thethao\\GUI\\fThanhToan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:01:44.654Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "fSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fSanPham.cs",
+              "RelativeDocumentMoniker": "Thethao\\GUI\\fSanPham.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fSanPham.cs [Design]",
+              "RelativeToolTip": "Thethao\\GUI\\fSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:01:43.564Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NhaCungCap.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\NhaCungCap.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\NhaCungCap.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\NhaCungCap.cs",
+              "RelativeToolTip": "Thethao\\DTO\\NhaCungCap.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:07.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "fNhaCungCap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fNhaCungCap.cs",
+              "RelativeDocumentMoniker": "Thethao\\GUI\\fNhaCungCap.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fNhaCungCap.cs [Design]",
+              "RelativeToolTip": "Thethao\\GUI\\fNhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:01:41.564Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MessageBoxType.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Enumerates\\MessageBoxType.cs",
+              "RelativeDocumentMoniker": "Thethao\\Enumerates\\MessageBoxType.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Enumerates\\MessageBoxType.cs",
+              "RelativeToolTip": "Thethao\\Enumerates\\MessageBoxType.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:01:39.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MessageBoxUtil.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Utills\\MessageBoxUtil.cs",
+              "RelativeDocumentMoniker": "Thethao\\Utills\\MessageBoxUtil.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\Utills\\MessageBoxUtil.cs",
+              "RelativeToolTip": "Thethao\\Utills\\MessageBoxUtil.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:54.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "fNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fNhanVien.cs",
+              "RelativeDocumentMoniker": "Thethao\\GUI\\fNhanVien.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fNhanVien.cs [Design]",
+              "RelativeToolTip": "Thethao\\GUI\\fNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:45.104Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "fTrangChuShadow.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fTrangChuShadow.cs",
+              "RelativeDocumentMoniker": "Thethao\\GUI\\fTrangChuShadow.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fTrangChuShadow.cs [Design]",
+              "RelativeToolTip": "Thethao\\GUI\\fTrangChuShadow.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:15.468Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "fXuatHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fXuatHoaDon.cs",
+              "RelativeDocumentMoniker": "Thethao\\GUI\\fXuatHoaDon.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\GUI\\fXuatHoaDon.cs [Design]",
+              "RelativeToolTip": "Thethao\\GUI\\fXuatHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:14.713Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\HoaDon.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\HoaDon.cs",
+              "RelativeToolTip": "Thethao\\DTO\\HoaDon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:08.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\KhachHang.cs",
+              "RelativeDocumentMoniker": "Thethao\\DTO\\KhachHang.cs",
+              "ToolTip": "C:\\Users\\tieub\\OneDrive\\Desktop\\btl cuahangdien tu\\btl\\Thethao\\DTO\\KhachHang.cs",
+              "RelativeToolTip": "Thethao\\DTO\\KhachHang.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T05:00:08.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
